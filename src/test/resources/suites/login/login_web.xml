@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="Login Suite" verbose="1" thread-count="2" parallel="methods">
+
+    <test name="Login Tests">
+        <classes>
+            <class name="com.altimetrik.altiframework.scripts.web.login.LoginTest"/>
+        </classes>
+    </test>
+
+</suite>

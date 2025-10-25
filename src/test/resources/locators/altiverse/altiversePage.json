@@ -1,0 +1,9 @@
+{
+  "defaultWait": 30,
+  "locators": {
+    "altiverseTab": {
+      "type": "xpath",
+      "value": "//*[contains(text(),'Altiverse')]"
+    }
+  }
+}

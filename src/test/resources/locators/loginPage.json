@@ -1,0 +1,29 @@
+{
+  "defaultWait": 30,
+  "locators": {
+    "altimetrikLogo": {
+      "type": "xpath",
+      "value": "//*[@alt='ant-logo']"
+    },
+    "loginHeaderText": {
+      "type": "xpath",
+      "value": "//*[contains(text(),'Make your move')]"
+    },
+    "loginSubHeaderText": {
+      "type": "xpath",
+      "value": "//*[contains(text(),'by entering your mail address')]"
+    },
+    "loginEmailAddress": {
+      "type": "id",
+      "value": "email"
+    },
+    "loginPassword": {
+      "type": "id",
+      "value": "password"
+    },
+    "loginletsGoBtn": {
+      "type": "classname",
+      "value": "go-btn"
+    }
+  }
+}

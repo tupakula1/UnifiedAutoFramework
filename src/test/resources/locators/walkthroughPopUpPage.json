@@ -1,0 +1,17 @@
+{
+  "defaultWait": 30,
+  "locators": {
+    "everythingAltiSkipBtn": {
+      "type": "xpath",
+      "value": "//*[contains(text(),'Skip')]"
+    },
+    "letsGetStartedBtn": {
+      "type": "xpath",
+      "value": "//*[contains(text(),'Get Started')]"
+    },
+    "skipNowBtn": {
+      "type": "xpath",
+      "value": "//*[text()='Skip Now']"
+    }
+  }
+}
