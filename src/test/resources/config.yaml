@@ -1,0 +1,63 @@
+env: stage
+
+environments:
+  stage:
+    apiBaseUrl: "https://staging.api.company.com"
+    webBaseUrl: "https://www.google.com/"
+  uat:
+    apiBaseUrl: "https://uat.api.company.com"
+    webBaseUrl: "https://uat.app.company.com"
+  prod:
+    apiBaseUrl: "https://prod.api.company.com"
+    webBaseUrl: "https://prod.app.company.com"
+web:
+  browsers:
+    chrome:
+      browserName: "Chrome"
+      headless: false
+      args:
+        - "--no-sandbox"
+        - "--start-maximized"
+    firefox:
+      browserName: "Firefox"
+      headless: false
+    edge:
+      browserName: "MicrosoftEdge"
+      headless: false
+
+mobile:
+  android:
+    - deviceName: "Pixel_8_Pro"
+      platformVersion: "14.0"
+      automationName: "UiAutomator2"
+      appPath: "apps/myapp.apk"
+      noReset: true
+    - deviceName: "Samsung_S23"
+      platformVersion: "13.0"
+      automationName: "UiAutomator2"
+      appPath: "apps/myapp.apk"
+      noReset: false
+  ios:
+    - deviceName: "iPhone_15_Pro"
+      platformVersion: "17.0"
+      automationName: "XCUITest"
+      appPath: "apps/myapp.ipa"
+      noReset: true
+
+execution:
+  mode: "cloud"           # local | cloud
+  provider: "browserstack" # browserstack | saucelabs | lambdatest | grid
+  parallel: true
+  maxThreads: 8
+
+cloud:
+  browserstack:
+    hub: "hub-cloud.browserstack.com/wd/hub"
+  saucelabs:
+    hub: "ondemand.saucelabs.com/wd/hub"
+  lambdatest:
+    hub: "hub.lambdatest.com/wd/hub"
+
+grid:
+  webHub: "http://localhost:4444/wd/hub"
+  appiumServer: "http://localhost:4723/wd/hub"

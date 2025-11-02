@@ -1,0 +1,18 @@
+{
+  "defaultWait": 30,
+  "locators": {
+    "googleSearchInput": {
+      "type": "xpath",
+      "value": "//*[@aria-label='Search']"
+    },
+    "googleBsSearch": {
+      "type": "xpath",
+      "value": "(//*[text()='browserstack'])[1]"
+    },
+    "googleHeader": {
+      "type": "xpath",
+      "value": "//*[@aria-label='Google']"
+    }
+
+  }
+}
